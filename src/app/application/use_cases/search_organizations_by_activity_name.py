@@ -1,5 +1,3 @@
-import uuid
-
 from app.application.dtos import OrganizationOut
 from app.application.ports import ActivityRepository, OrganizationRepository
 
